@@ -1,0 +1,696 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>flux</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>20260516194422UVPV7U</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>20260516194422OBNF8Q</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>4.0.0</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>APRENDER A EMPRENDER</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_subtitle</key>
+    <value>Trabajaremos Lengua y Conocimiento del medio de una forma activa y participativa. </value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_author</key>
+    <value>Sonia Pozo Luna </value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_description</key>
+    <value>Situación de aprendizaje dirigida a 6º de Educación Primaria que trabaja todas las competencias y en especial la Competencia Emprendedora. </value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution - share alike 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by-sa/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>flux</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1778926493617</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>ec4d34b3-350c-4c73-90f3-6537c4d26a8d</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Presentación</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Presentación</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Presentación</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>ec4d34b3-350c-4c73-90f3-6537c4d26a8d</odePageId>
+      <odeBlockId>block-1778928242444-r6o46x6ca</odeBlockId>
+      <blockName>APRENDER A EMPRENDER</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>ec4d34b3-350c-4c73-90f3-6537c4d26a8d</odePageId>
+          <odeBlockId>block-1778928242444-r6o46x6ca</odeBlockId>
+          <odeIdeviceId>idevice-1778928242439-czkgqqm07</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><a href="https://canva.link/yj5e4usiltx1g0i" title="">https://canva.link/yj5e4usiltx1g0i</a><img src="{{context_path}}/content/resources/empresas-del-futuro-.jpg" title="APRENDER A EMPRENDER" width="1004" height="994" alt="" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778928242439-czkgqqm07","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><a href=\"https://canva.link/yj5e4usiltx1g0i\" title=\"\">https://canva.link/yj5e4usiltx1g0i</a><img src=\"{{context_path}}/content/resources/empresas-del-futuro-.jpg\" title=\"APRENDER A EMPRENDER\" width=\"1004\" height=\"994\" alt=\"\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778927839274-6ocqaloow</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Guía Didáctica</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Guía Didáctica</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778927839274-6ocqaloow</odePageId>
+      <odeBlockId>block-1778928527774-4bm7v7k1s</odeBlockId>
+      <blockName>RELACIÓN ENTRE TAREAS  Y CRITERIOS DE EVALUACIÓN</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778927839274-6ocqaloow</odePageId>
+          <odeBlockId>block-1778928527774-4bm7v7k1s</odeBlockId>
+          <odeIdeviceId>idevice-1778928527771-7esyiy1nk</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><a href="https://docs.google.com/document/d/1142cL_heC9gk9v0qsULVcX7Ug6FUkS7EHWtunPEFKZo/edit?usp=sharing" title="">https://docs.google.com/document/d/1142cL_heC9gk9v0qsULVcX7Ug6FUkS7EHWtunPEFKZo/edit?usp=sharing</a></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778928527771-7esyiy1nk","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><a href=\"https://docs.google.com/document/d/1142cL_heC9gk9v0qsULVcX7Ug6FUkS7EHWtunPEFKZo/edit?usp=sharing\" title=\"\">https://docs.google.com/document/d/1142cL_heC9gk9v0qsULVcX7Ug6FUkS7EHWtunPEFKZo/edit?usp=sharing</a></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778927851697-h7wdkpp3d</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Zona del Alumnado</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Zona del Alumnado</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778927875336-117lqv3hn</odePageId>
+  <odeParentPageId>page-1778927851697-h7wdkpp3d</odeParentPageId>
+  <pageName>Protección de Datos </pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Protección de Datos </value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778927875336-117lqv3hn</odePageId>
+      <odeBlockId>block-1778928684251-3fljvjiao</odeBlockId>
+      <blockName>DERECHOS DIGITALES</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778927875336-117lqv3hn</odePageId>
+          <odeBlockId>block-1778928684251-3fljvjiao</odeBlockId>
+          <odeIdeviceId>idevice-1778928684249-jd023fv8p</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><a href="https://canva.link/ve45c4sl0trcdf6" title="">https://canva.link/ve45c4sl0trcdf6</a></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778928684249-jd023fv8p","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><a href=\"https://canva.link/ve45c4sl0trcdf6\" title=\"\">https://canva.link/ve45c4sl0trcdf6</a></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778927904042-nsco84t40</odePageId>
+  <odeParentPageId>page-1778927851697-h7wdkpp3d</odeParentPageId>
+  <pageName>El Desafío</pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>El Desafío</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>El Desafío</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778927904042-nsco84t40</odePageId>
+      <odeBlockId>block-1778928778692-pre8tj33e</odeBlockId>
+      <blockName>PRODUCTO FINAL</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778927904042-nsco84t40</odePageId>
+          <odeBlockId>block-1778928778692-pre8tj33e</odeBlockId>
+          <odeIdeviceId>idevice-1778928778689-1na684hqi</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Como producto final de esta situación de aprendizaje llamada “Aprender a emprender” enmarcada dentro del área de Conocimiento del Medio los alumnos/as crearán por grupos de 4 un formulario Kahoot.</p>
+<p>Debéis inventar 10 preguntas de opción múltiple con posibles respuestas y también añadir una imagen relacionada con cada pregunta. Os registraréis con vuestro correo (el del cole). </p>
+<p>Después en clase cada grupo realizará los cuestionarios que sus compañeros/as han diseñado y finalmente haremos un debate final donde hablaremos si habéis aprendido contenido durante la elaboración, si os ha resultado difícil, etc.</p>
+<p>Esta actividad se realizará usando el aula de informática disponible en nuestro centro, en la cual disponemos de 20 ordenadores con acceso a internet.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778928778689-1na684hqi","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Como producto final de esta situación de aprendizaje llamada “Aprender a emprender” enmarcada dentro del área de Conocimiento del Medio los alumnos/as crearán por grupos de 4 un formulario Kahoot.</p>\n<p>Debéis inventar 10 preguntas de opción múltiple con posibles respuestas y también añadir una imagen relacionada con cada pregunta. Os registraréis con vuestro correo (el del cole). </p>\n<p>Después en clase cada grupo realizará los cuestionarios que sus compañeros/as han diseñado y finalmente haremos un debate final donde hablaremos si habéis aprendido contenido durante la elaboración, si os ha resultado difícil, etc.</p>\n<p>Esta actividad se realizará usando el aula de informática disponible en nuestro centro, en la cual disponemos de 20 ordenadores con acceso a internet.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778927921265-xzes661mt</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Plan de trabajo</pageName>
+  <odeNavStructureOrder>5</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Plan de trabajo</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Plan de trabajo</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778927921265-xzes661mt</odePageId>
+      <odeBlockId>block-1778930141358-gaj6luj9z</odeBlockId>
+      <blockName>PLAN DE TRABAJO</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778927921265-xzes661mt</odePageId>
+          <odeBlockId>block-1778930141358-gaj6luj9z</odeBlockId>
+          <odeIdeviceId>idevice-1778930141357-9y4ukeemm</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><a href="https://canva.link/9714keorixslh5a" title="">https://canva.link/9714keorixslh5a</a></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778930141357-9y4ukeemm","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><a href=\"https://canva.link/9714keorixslh5a\" title=\"\">https://canva.link/9714keorixslh5a</a></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778927947769-3mvw18ttg</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Recursos de Consulta</pageName>
+  <odeNavStructureOrder>6</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Recursos de Consulta</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778927947769-3mvw18ttg</odePageId>
+      <odeBlockId>block-1778929533600-iiocghvoe</odeBlockId>
+      <blockName>CONSULTA DOCENTE</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778927947769-3mvw18ttg</odePageId>
+          <odeBlockId>block-1778929533600-iiocghvoe</odeBlockId>
+          <odeIdeviceId>idevice-1778929533597-0ugkvjtrv</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><a href="https://www.symbaloo.com/shared/AAAAAbT1IusAA41-5ENxIw==" title="">https://www.symbaloo.com/shared/AAAAAbT1IusAA41-5ENxIw==</a></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778929533597-0ugkvjtrv","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><a href=\"https://www.symbaloo.com/shared/AAAAAbT1IusAA41-5ENxIw==\" title=\"\">https://www.symbaloo.com/shared/AAAAAbT1IusAA41-5ENxIw==</a></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-1778927947769-3mvw18ttg</odePageId>
+      <odeBlockId>block-1778929625886-y91t2tatz</odeBlockId>
+      <blockName>CONSULTA ALUMANDO</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778927947769-3mvw18ttg</odePageId>
+          <odeBlockId>block-1778929625886-y91t2tatz</odeBlockId>
+          <odeIdeviceId>idevice-1778929625885-egdd0dxcw</odeIdeviceId>
+          <odeIdeviceTypeName>external-website</odeIdeviceTypeName>
+          <htmlView><![CDATA[      <div id="iframeWebsiteIdevice">       <iframe src="https://padlet.com/sonia_18luna/tejiendo-sombras-en-el-f-lix-eb6qcadcd1sduunx" size="2" width="600" height="300" style="width:100%;">      </iframe>      <div class="iframe-error-message" style="display:none;">No se puede mostrar un iframe en HTTP en una web HTTPS.</div>       </div>      ]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778927962996-h0144rhxk</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Evaluación</pageName>
+  <odeNavStructureOrder>7</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Evaluación</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Evaluación</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778927962996-h0144rhxk</odePageId>
+      <odeBlockId>block-1778930292667-hou5g6kaz</odeBlockId>
+      <blockName>Rúbrica</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778927962996-h0144rhxk</odePageId>
+          <odeBlockId>block-1778930292667-hou5g6kaz</odeBlockId>
+          <odeIdeviceId>idevice-1778930292665-bnizkr3wg</odeIdeviceId>
+          <odeIdeviceTypeName>rubric</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="rubric-IDevice"><div class="exe-rubrics-instructions gameQP-instructions"><p><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;">Completa la siguiente rúbrica</span></span></p></div><div class="rubric"><div class="exe-rubrics-DataGame js-hidden">%7B%22typeGame%22%3A%22Rubric%22%2C%22version%22%3A2%2C%22id%22%3A%22idevice-1778930292665-bnizkr3wg%22%2C%22table%22%3A%7B%22title%22%3A%22R%FAbrica%20de%20ejemplo%20%284x4%29%22%2C%22categories%22%3A%5B%22Presentaci%F3n%22%2C%22Conocimiento%20%22%2C%22Material%20%22%2C%22Lenguaje%20corporal%20%22%2C%22Voz%22%5D%2C%22scores%22%3A%5B%22Nivel%201%22%2C%22Nivel%202%22%2C%22Nivel%203%22%2C%22Nivel%204%22%5D%2C%22descriptions%22%3A%5B%5B%7B%22weight%22%3A%222%22%2C%22text%22%3A%22Siempre%20comienza%20present%E1ndose%20y%20presentando%20el%20trabajo%20a%20exponer%2C%20indicando%20claramente%20el%20t%EDtulo%20y%20la%20tem%E1tica%20que%20va%20a%20desarrollar.%20Adem%E1s%2C%20da%20paso%20al%20siguiente%20ponente%20de%20forma%20adecuada.%22%7D%2C%7B%22weight%22%3A%221.75%22%2C%22text%22%3A%22Normalmente%20comienza%20present%E1ndose%20y%20presentando%20el%20trabajo%20a%20exponer%2C%20indicando%20el%20t%EDtulo%20y%20la%20tem%E1tica%20a%20desarrollar.%20Tambi%E9n%20suele%20dar%20paso%20al%20siguiente%20ponente.%22%7D%2C%7B%22weight%22%3A%221.25%22%2C%22text%22%3A%22A%20veces%20olvida%20presentarse%20o%20presentar%20correctamente%20el%20trabajo%2C%20el%20t%EDtulo%20o%20la%20tem%E1tica%20que%20va%20a%20desarrollar.%20Da%20paso%20al%20siguiente%20ponente%20con%20dificultad.%22%7D%2C%7B%22weight%22%3A%220.75%22%2C%22text%22%3A%22No%20se%20presenta%20ni%20presenta%20el%20trabajo%2C%20el%20t%EDtulo%20o%20la%20tem%E1tica%20que%20va%20a%20desarrollar.%22%7D%5D%2C%5B%7B%22weight%22%3A%222%22%2C%22text%22%3A%22Muestra%20un%20gran%20conocimiento%20del%20tema%2C%20aporta%20informaci%F3n%20nueva%20y%20responde%20con%20seguridad%20a%20las%20preguntas.%22%7D%2C%7B%22weight%22%3A%221.75%22%2C%22text%22%3A%22Transmite%20conocimientos%20sobre%20el%20tema%2C%20aunque%20aporta%20poca%20informaci%F3n%20nueva.%20Responde%20a%20algunas%20preguntas%20correctamente.%22%7D%2C%7B%22weight%22%3A%221.25%22%2C%22text%22%3A%22Sus%20conocimientos%20sobre%20el%20tema%20son%20escasos%2C%20necesita%20mirar%20el%20guion%20con%20frecuencia%20o%20muestra%20dudas%20al%20explicar.%22%7D%2C%7B%22weight%22%3A%220.75%22%2C%22text%22%3A%22No%20es%20capaz%20de%20transmitir%20conocimientos%20sobre%20el%20tema%2C%20incluso%20siguiendo%20la%20lectura%20del%20guion.%22%7D%5D%2C%5B%7B%22weight%22%3A%222%22%2C%22text%22%3A%22La%20presentaci%F3n%20de%20Canva%20es%20clara%2C%20visual%20y%20muy%20bien%20organizada.%20Utiliza%20im%E1genes%2C%20texto%20y%20dise%F1o%20de%20forma%20equilibrada%20y%20atractiva.%22%7D%2C%7B%22weight%22%3A%221.75%22%2C%22text%22%3A%22La%20presentaci%F3n%20es%20clara%20y%20ordenada%20en%20general.%20Incluye%20elementos%20visuales%20adecuados%20que%20apoyan%20la%20explicaci%F3n.%22%7D%2C%7B%22weight%22%3A%221.25%22%2C%22text%22%3A%22La%20presentaci%F3n%20tiene%20algunos%20elementos%20poco%20claros%20o%20desordenados.%20El%20uso%20de%20im%E1genes%20y%20dise%F1o%20es%20limitado%20o%20poco%20eficaz.%22%7D%2C%7B%22weight%22%3A%220.75%22%2C%22text%22%3A%22La%20presentaci%F3n%20es%20poco%20clara%20o%20desorganizada.%20Hace%20un%20uso%20incorrecto%20o%20muy%20escaso%20de%20los%20recursos%20visuales%20en%20Canva.%22%7D%5D%2C%5B%7B%22weight%22%3A%222%22%2C%22text%22%3A%22Mantiene%20una%20buena%20postura%2C%20mira%20al%20p%FAblico%20y%20utiliza%20gestos%20naturales.%20Se%20mueve%20con%20seguridad%20y%20su%20expresi%F3n%20acompa%F1a%20lo%20que%20explica.%22%7D%2C%7B%22weight%22%3A%221.75%22%2C%22text%22%3A%22Generalmente%20mantiene%20buena%20postura%20y%20contacto%20visual.%20Utiliza%20algunos%20gestos%20y%20muestra%20bastante%20seguridad.%22%7D%2C%7B%22weight%22%3A%221.25%22%2C%22text%22%3A%22A%20veces%20pierde%20la%20postura%20o%20mira%20poco%20al%20p%FAblico.%20Usa%20pocos%20gestos%20o%20muestra%20algo%20de%20nerviosismo.%22%7D%2C%7B%22weight%22%3A%220.75%22%2C%22text%22%3A%22Mantiene%20una%20postura%20inadecuada%20y%20evita%20mirar%20al%20p%FAblico.%20No%20utiliza%20gestos%20y%20se%20muestra%20muy%20nervioso/a%20o%20inseguro/a.%22%7D%5D%2C%5B%7B%22weight%22%3A%222%22%2C%22text%22%3A%22Se%20expresa%20de%20manera%20fluida%2C%20vocalizando%20y%20respetando%20los%20silencios.%20Utiliza%20una%20velocidad%2C%20tono%20y%20volumen%20adecuados.%22%7D%2C%7B%22weight%22%3A%221.75%22%2C%22text%22%3A%22Se%20expresa%20de%20manera%20fluida%20y%20vocaliza%20correctamente.%20Mantiene%20un%20tono%20adecuado%2C%20aunque%20a%20veces%20habla%20demasiado%20r%E1pido%20o%20demasiado%20lento.%22%7D%2C%7B%22weight%22%3A%221.25%22%2C%22text%22%3A%22Se%20expresa%20con%20cierta%20fluidez%2C%20pero%20no%20vocaliza%20bien%20o%20el%20tono%20de%20voz%20no%20es%20adecuado.%22%7D%2C%7B%22weight%22%3A%220.75%22%2C%22text%22%3A%22Se%20traba%20al%20hablar%20y%20no%20vocaliza%20correctamente.%20Su%20tono%20de%20voz%20no%20es%20adecuado.%22%7D%5D%5D%7D%2C%22title%22%3A%22R%FAbrica%20de%20ejemplo%20%284x4%29%22%2C%22categories%22%3A%5B%22Presentaci%F3n%22%2C%22Conocimiento%20%22%2C%22Material%20%22%2C%22Lenguaje%20corporal%20%22%2C%22Voz%22%5D%2C%22scores%22%3A%5B%22Nivel%201%22%2C%22Nivel%202%22%2C%22Nivel%203%22%2C%22Nivel%204%22%5D%2C%22descriptions%22%3A%5B%5B%7B%22weight%22%3A%222%22%2C%22text%22%3A%22Siempre%20comienza%20present%E1ndose%20y%20presentando%20el%20trabajo%20a%20exponer%2C%20indicando%20claramente%20el%20t%EDtulo%20y%20la%20tem%E1tica%20que%20va%20a%20desarrollar.%20Adem%E1s%2C%20da%20paso%20al%20siguiente%20ponente%20de%20forma%20adecuada.%22%7D%2C%7B%22weight%22%3A%221.75%22%2C%22text%22%3A%22Normalmente%20comienza%20present%E1ndose%20y%20presentando%20el%20trabajo%20a%20exponer%2C%20indicando%20el%20t%EDtulo%20y%20la%20tem%E1tica%20a%20desarrollar.%20Tambi%E9n%20suele%20dar%20paso%20al%20siguiente%20ponente.%22%7D%2C%7B%22weight%22%3A%221.25%22%2C%22text%22%3A%22A%20veces%20olvida%20presentarse%20o%20presentar%20correctamente%20el%20trabajo%2C%20el%20t%EDtulo%20o%20la%20tem%E1tica%20que%20va%20a%20desarrollar.%20Da%20paso%20al%20siguiente%20ponente%20con%20dificultad.%22%7D%2C%7B%22weight%22%3A%220.75%22%2C%22text%22%3A%22No%20se%20presenta%20ni%20presenta%20el%20trabajo%2C%20el%20t%EDtulo%20o%20la%20tem%E1tica%20que%20va%20a%20desarrollar.%22%7D%5D%2C%5B%7B%22weight%22%3A%222%22%2C%22text%22%3A%22Muestra%20un%20gran%20conocimiento%20del%20tema%2C%20aporta%20informaci%F3n%20nueva%20y%20responde%20con%20seguridad%20a%20las%20preguntas.%22%7D%2C%7B%22weight%22%3A%221.75%22%2C%22text%22%3A%22Transmite%20conocimientos%20sobre%20el%20tema%2C%20aunque%20aporta%20poca%20informaci%F3n%20nueva.%20Responde%20a%20algunas%20preguntas%20correctamente.%22%7D%2C%7B%22weight%22%3A%221.25%22%2C%22text%22%3A%22Sus%20conocimientos%20sobre%20el%20tema%20son%20escasos%2C%20necesita%20mirar%20el%20guion%20con%20frecuencia%20o%20muestra%20dudas%20al%20explicar.%22%7D%2C%7B%22weight%22%3A%220.75%22%2C%22text%22%3A%22No%20es%20capaz%20de%20transmitir%20conocimientos%20sobre%20el%20tema%2C%20incluso%20siguiendo%20la%20lectura%20del%20guion.%22%7D%5D%2C%5B%7B%22weight%22%3A%222%22%2C%22text%22%3A%22La%20presentaci%F3n%20de%20Canva%20es%20clara%2C%20visual%20y%20muy%20bien%20organizada.%20Utiliza%20im%E1genes%2C%20texto%20y%20dise%F1o%20de%20forma%20equilibrada%20y%20atractiva.%22%7D%2C%7B%22weight%22%3A%221.75%22%2C%22text%22%3A%22La%20presentaci%F3n%20es%20clara%20y%20ordenada%20en%20general.%20Incluye%20elementos%20visuales%20adecuados%20que%20apoyan%20la%20explicaci%F3n.%22%7D%2C%7B%22weight%22%3A%221.25%22%2C%22text%22%3A%22La%20presentaci%F3n%20tiene%20algunos%20elementos%20poco%20claros%20o%20desordenados.%20El%20uso%20de%20im%E1genes%20y%20dise%F1o%20es%20limitado%20o%20poco%20eficaz.%22%7D%2C%7B%22weight%22%3A%220.75%22%2C%22text%22%3A%22La%20presentaci%F3n%20es%20poco%20clara%20o%20desorganizada.%20Hace%20un%20uso%20incorrecto%20o%20muy%20escaso%20de%20los%20recursos%20visuales%20en%20Canva.%22%7D%5D%2C%5B%7B%22weight%22%3A%222%22%2C%22text%22%3A%22Mantiene%20una%20buena%20postura%2C%20mira%20al%20p%FAblico%20y%20utiliza%20gestos%20naturales.%20Se%20mueve%20con%20seguridad%20y%20su%20expresi%F3n%20acompa%F1a%20lo%20que%20explica.%22%7D%2C%7B%22weight%22%3A%221.75%22%2C%22text%22%3A%22Generalmente%20mantiene%20buena%20postura%20y%20contacto%20visual.%20Utiliza%20algunos%20gestos%20y%20muestra%20bastante%20seguridad.%22%7D%2C%7B%22weight%22%3A%221.25%22%2C%22text%22%3A%22A%20veces%20pierde%20la%20postura%20o%20mira%20poco%20al%20p%FAblico.%20Usa%20pocos%20gestos%20o%20muestra%20algo%20de%20nerviosismo.%22%7D%2C%7B%22weight%22%3A%220.75%22%2C%22text%22%3A%22Mantiene%20una%20postura%20inadecuada%20y%20evita%20mirar%20al%20p%FAblico.%20No%20utiliza%20gestos%20y%20se%20muestra%20muy%20nervioso/a%20o%20inseguro/a.%22%7D%5D%2C%5B%7B%22weight%22%3A%222%22%2C%22text%22%3A%22Se%20expresa%20de%20manera%20fluida%2C%20vocalizando%20y%20respetando%20los%20silencios.%20Utiliza%20una%20velocidad%2C%20tono%20y%20volumen%20adecuados.%22%7D%2C%7B%22weight%22%3A%221.75%22%2C%22text%22%3A%22Se%20expresa%20de%20manera%20fluida%20y%20vocaliza%20correctamente.%20Mantiene%20un%20tono%20adecuado%2C%20aunque%20a%20veces%20habla%20demasiado%20r%E1pido%20o%20demasiado%20lento.%22%7D%2C%7B%22weight%22%3A%221.25%22%2C%22text%22%3A%22Se%20expresa%20con%20cierta%20fluidez%2C%20pero%20no%20vocaliza%20bien%20o%20el%20tono%20de%20voz%20no%20es%20adecuado.%22%7D%2C%7B%22weight%22%3A%220.75%22%2C%22text%22%3A%22Se%20traba%20al%20hablar%20y%20no%20vocaliza%20correctamente.%20Su%20tono%20de%20voz%20no%20es%20adecuado.%22%7D%5D%5D%2C%22instructions%22%3A%22%3Cp%3E%3Cspan%20dir%3D%5C%22auto%5C%22%20style%3D%5C%22vertical-align%3A%20inherit%3B%5C%22%3E%3Cspan%20dir%3D%5C%22auto%5C%22%20style%3D%5C%22vertical-align%3A%20inherit%3B%5C%22%3ECompleta%20la%20siguiente%20r%FAbrica%3C/span%3E%3C/span%3E%3C/p%3E%22%2C%22visible-info%22%3Afalse%2C%22i18n%22%3A%7B%22rubric%22%3A%22R%FAbrica%22%2C%22activity%22%3A%22Actividad%22%2C%22name%22%3A%22Nombre%22%2C%22date%22%3A%22Fecha%22%2C%22score%22%3A%22Puntuaci%F3n%22%2C%22notes%22%3A%22Notas%22%2C%22download%22%3A%22Descargar%22%2C%22msgDelete%22%3A%22%BFSeguro%20que%20desea%20borrar%20todos%20los%20campos%20del%20formulario%3F%22%2C%22reset%22%3A%22Reiniciar%22%2C%22print%22%3A%22Imprimir%22%2C%22apply%22%3A%22Aplicar%22%2C%22newWindow%22%3A%22Ventana%20nueva%22%2C%22msgEndGameScore%22%3A%22Completa%20la%20r%FAbrica%20antes%20de%20guardar%20tu%20puntuaci%F3n.%22%2C%22msgScoreScorm%22%3A%22La%20puntuaci%F3n%20no%20se%20puede%20guardar%20porque%20esta%20p%E1gina%20no%20forma%20parte%20%20de%20un%20paquete%20SCORM.%22%2C%22msgOnlySaveScore%22%3A%22%A1Solo%20puede%20guardar%20la%20puntuaci%F3n%20una%20vez%21%22%2C%22msgYouScore%22%3A%22Su%20puntuaci%F3n%22%2C%22msgOnlySaveAuto%22%3A%22Tu%20puntuaci%F3n%20se%20guardar%E1%20despu%E9s%20de%20cada%20cambio.%20Solo%20puedes%20completarla%20una%20vez.%22%2C%22msgSaveAuto%22%3A%22Tu%20puntuaci%F3n%20se%20guardar%E1%20autom%E1ticamente%20despu%E9s%20de%20cada%20cambio.%22%2C%22msgSeveralScore%22%3A%22Puede%20guardar%20la%20puntuaci%F3n%20tantas%20veces%20como%20quiera%22%2C%22msgYouLastScore%22%3A%22La%20%FAltima%20puntuaci%F3n%20guardada%20es%22%2C%22msgActityComply%22%3A%22Ya%20ha%20realizado%20esta%20actividad.%22%2C%22msgPlaySeveralTimes%22%3A%22Puede%20realizar%20esta%20actividad%20cuantas%20veces%20quiera%22%2C%22msgScore%22%3A%22Puntuaci%F3n%22%2C%22msgWeight%22%3A%22Peso%22%7D%2C%22isScorm%22%3A0%2C%22textButtonScorm%22%3A%22Guardar%20la%20puntuaci%F3n%22%2C%22repeatActivity%22%3Atrue%2C%22weighted%22%3A100%7D</div><ul class="exe-rubrics-strings"><li class="rubric">Rúbrica</li><li class="activity">Actividad</li><li class="name">Nombre</li><li class="date">Fecha</li><li class="score">Puntuación</li><li class="notes">Notas</li><li class="download">Descargar</li><li class="msgDelete">¿Seguro que desea borrar todos los campos del formulario?</li><li class="reset">Reiniciar</li><li class="print">Imprimir</li><li class="apply">Aplicar</li><li class="newWindow">Ventana nueva</li><li class="msgEndGameScore">Completa la rúbrica antes de guardar tu puntuación.</li><li class="msgScoreScorm">La puntuación no se puede guardar porque esta página no forma parte  de un paquete SCORM.</li><li class="msgOnlySaveScore">¡Solo puede guardar la puntuación una vez!</li><li class="msgYouScore">Su puntuación</li><li class="msgOnlySaveAuto">Tu puntuación se guardará después de cada cambio. Solo puedes completarla una vez.</li><li class="msgSaveAuto">Tu puntuación se guardará automáticamente después de cada cambio.</li><li class="msgSeveralScore">Puede guardar la puntuación tantas veces como quiera</li><li class="msgYouLastScore">La última puntuación guardada es</li><li class="msgActityComply">Ya ha realizado esta actividad.</li><li class="msgPlaySeveralTimes">Puede realizar esta actividad cuantas veces quiera</li><li class="msgScore">Puntuación</li><li class="msgWeight">Peso</li></ul></div><div class="exe-rubrics-richtext-data sr-av"><span class="exe-rubrics-instructions-data">%3Cp%3E%3Cspan%20dir%3D%22auto%22%20style%3D%22vertical-align%3A%20inherit%3B%22%3E%3Cspan%20dir%3D%22auto%22%20style%3D%22vertical-align%3A%20inherit%3B%22%3ECompleta%20la%20siguiente%20r%FAbrica%3C/span%3E%3C/span%3E%3C/p%3E</span><span class="exe-rubrics-text-after-data"></span></div></div>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778931347332-b9vrmurns</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Créditos</pageName>
+  <odeNavStructureOrder>8</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Créditos</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778931347332-b9vrmurns</odePageId>
+      <odeBlockId>block-1778931363833-gaq0e7df0</odeBlockId>
+      <blockName>CRÉDITOS</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778931347332-b9vrmurns</odePageId>
+          <odeBlockId>block-1778931363833-gaq0e7df0</odeBlockId>
+          <odeIdeviceId>idevice-1778931363831-solfudup7</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Sonia Pozo Luna </p>
+<p>Licencia: (CC BY-SA)</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778931363831-solfudup7","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Sonia Pozo Luna </p>\n<p>Licencia: (CC BY-SA)</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-1778931347332-b9vrmurns</odePageId>
+      <odeBlockId>block-1778931487168-o85ir7b90</odeBlockId>
+      <blockName>Descargar el archivo fuente</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778931347332-b9vrmurns</odePageId>
+          <odeBlockId>block-1778931487168-o85ir7b90</odeBlockId>
+          <odeIdeviceId>idevice-1778931487166-5keii4x60</odeIdeviceId>
+          <odeIdeviceTypeName>download-source-file</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-download-package-instructions"><table class="exe-table exe-package-info"><caption>Información general sobre este recurso educativo</caption>
+<tbody>
+<tr>
+<th>Título</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-title">APRENDER A EMPRENDER</span></td>
+</tr>
+<tr>
+<th>Descripción</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-description">Situación de aprendizaje dirigida a 6º de Educación Primaria que trabaja todas las competencias y en especial la Competencia Emprendedora. </span></td>
+</tr>
+<tr>
+<th>Autoría</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-author">Sonia Pozo Luna </span></td>
+</tr>
+<tr>
+<th>Licencia</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-license">creative commons: attribution - share alike 4.0</span></td>
+</tr>
+</tbody>
+</table>
+<p style="text-align: center;">Este contenido fue creado con <a href="https://exelearning.net/">eXeLearning</a>, el editor libre y de fuente abierta diseñado para crear recursos educativos.</p></div><p class="exe-download-package-link"><a download="exe-package:elp-name" href="exe-package:elp" style="background-color:#107275;color:#ffffff;">Descargar el archivo .elpx</a></p>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
